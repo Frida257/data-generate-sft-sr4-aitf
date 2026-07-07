@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+output/
+*.log
+data/
+logs/
+token_report.txt
+
